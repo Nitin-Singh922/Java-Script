@@ -1,77 +1,77 @@
-# ✊ Stone Paper Scissors Game
+# ✊ Rock Paper Scissors Using DOM
 
-A simple and interactive **Stone Paper Scissors Game** built using HTML and JavaScript. Play against the computer, which randomly generates its choice, and find out who wins!
+A beginner-friendly Rock Paper Scissors game built using **HTML and JavaScript**. Play against the computer, track your scores, and reset the game whenever you want.
 
 ## 🚀 Features
 
-- **Three Choices:** Choose between Stone, Paper, and Scissors.
-- **Random Computer Choice:** Computer generates a random choice using JavaScript's `Math.random()`.
-- **Winner Detection:** Automatically determines whether you win, lose, or tie.
-- **Score Tracking:** Keeps track of wins, losses, and ties.
-- **Reset Score:** Reset all scores to zero with a single click.
-- **Alert Messages:** Displays the game result after every round.
+- Three choices: Stone, Paper, and Scissors.
+- Random computer choice.
+- Automatic winner detection.
+- Tracks wins, losses, and ties.
+- Reset Score functionality.
+- Displays game results using JavaScript alerts.
 
 ## 🛠️ Technologies Used
 
-- HTML5 – Structure of the webpage.
-- JavaScript – Game logic, random computer choices, and score management.
+- HTML5
+- JavaScript
+- DOM Manipulation
 
 ## 🎮 How to Play
 
-1. Open the game in your browser.
-2. Click on **Stone**, **Paper**, or **Scissors**.
-3. The computer will randomly select its choice.
-4. The result will appear in an alert message.
-5. Your score will automatically update.
-6. Click **Reset Score** to start a new game.
+1. Open the `rockPaperScissorUsingDOM.html` file in your browser.
+2. Select Stone, Paper, or Scissors.
+3. The computer will randomly make its choice.
+4. A popup will display the result.
+5. Your score will update automatically.
+6. Click Reset Score to reset the scoreboard.
 
 ## 📋 Game Rules
 
-| Your Choice | Computer Choice | Result |
+| Player | Computer | Result |
 |---|---|---|
-| Stone | Scissors | You Win |
-| Paper | Stone | You Win |
-| Scissors | Paper | You Win |
+| Stone | Scissors | Win |
+| Paper | Stone | Win |
+| Scissors | Paper | Win |
 | Same Choice | Same Choice | Tie |
-| Otherwise | Otherwise | You Lose |
-
-## 💻 How to Run
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project folder in VS Code.
-3. Open the `index.html` file.
-4. Run it using Live Server or open it directly in your browser.
 
 ## 📂 Project Structure
 
 ```text
-Stone-Paper-Scissors/
+rockPaperScissorUsingDOM/
 │
-└── index.html
+├── README.md
+└── rockPaperScissorUsingDOM.html
 ```
 
-## 📚 Concepts Learned
+## 📚 JavaScript Concepts Practiced
 
-Through this project, I practiced:
-
-- JavaScript Functions
-- Conditional Statements (`if-else`)
-- Objects and Properties
+- Functions
+- If-Else Statements
+- Objects
 - DOM Manipulation
 - `Math.random()`
 - Template Literals
-- Event Handling (`onclick`)
-- Updating HTML elements dynamically
+- Event Handling
+- Updating HTML Elements Dynamically
+
+## ▶️ Run Locally
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/Nitin-Singh922/Java-Script.git
+   ```
+
+2. Open the `rockPaperScissorUsingDOM` folder.
+3. Open `rockPaperScissorUsingDOM.html` in your browser.
 
 ## 👨‍💻 Author
 
-Created as a beginner JavaScript practice project to improve my understanding of JavaScript functions and DOM manipulation.
+**Nitin Singh**
+
+GitHub: [@Nitin-Singh922](https://github.com/Nitin-Singh922)
 
 ---
 
-⭐ If you like this project, consider giving it a star!
+⭐ Thanks for checking out this project!
